@@ -1,0 +1,12 @@
+node_modules/
+.project_id
+.github_repo
+.env
+.env.*
+.grok/
+.vercel/
+.tanstack/
+artifacts/
+screenshots/
+AGENTS.md
+.node_modules.lock

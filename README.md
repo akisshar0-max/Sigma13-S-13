@@ -1,7 +1,3 @@
-# Sigma13-S-13
-App de coherencia: secuencia Sigma-13 (S(n) hacia φ y el 13), tonos puros, cuatro álbumes y un agente en modo preciso o abierto. Oscura, letra grande y comprobable. Cabe en el campo Description. Temas útiles: sigma-13, golden-ratio, web-audio, accessibility, spanish.
-
-
 # Sigma-13
 
 Espacio para mirar una estructura: una secuencia, unos tonos y un agente. Lo que se afirma se puede calcular o escuchar. No es un templo ni una doctrina.
@@ -47,3 +43,9 @@ El agente gasta créditos solo cuando alguien envía un mensaje. El resto no.
 ```bash
 npm install
 npm run dev
+```
+
+```bash
+npm run typecheck
+npm run build
+```
